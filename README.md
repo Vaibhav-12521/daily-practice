@@ -27,7 +27,7 @@ Each solved problem lives in its own folder with a `.md` file named after the pr
 
 ## 📊 Progress
 
-<table>
+<table> 
 <tr>
 <th>By Difficulty</th>
 <th>By Platform</th>
