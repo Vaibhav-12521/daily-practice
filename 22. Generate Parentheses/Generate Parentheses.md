@@ -12,7 +12,7 @@ Given `n` pairs of parentheses, write a function to **generate all combinations 
 
 ### Example 1
 
-**Input:** `n = 3`
+**Input:** `n = 3` 
 
 **Output:** `["((()))","(()())","(())()","()(())","()()()"]`
 
