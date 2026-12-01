@@ -132,7 +132,7 @@ public class Solution {
         }
         sc.close(); 
     }
-} 
+}  
 ```
 ### What Each Part Does 
  
