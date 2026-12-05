@@ -3,7 +3,7 @@
 | Platform | Difficulty | Topic | Language | Status |
 |----------|:----------:|-------|----------|:------:|
 | [LeetCode](https://leetcode.com/problems/merge-k-sorted-lists/) | 🔴 Hard | Linked List, Divide and Conquer, Merge Sort | JavaScript | ✅ Accepted (0 ms) |
-
+ 
 ---
 
 ## 📝 Question
