@@ -4,7 +4,7 @@
 |----------|:----------:|-------|----------|:------:|
 | [LeetCode](https://leetcode.com/problems/swap-nodes-in-pairs/) | 🟡 Medium | Linked List, Recursion | JavaScript | ✅ Accepted (0 ms) |
 
---- 
+---
 
 ## 📝 Question
 
