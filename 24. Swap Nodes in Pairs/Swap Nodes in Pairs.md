@@ -64,11 +64,48 @@ Before:   prev ──► first ──► second ──► rest
 After:    prev ──► second ──► first ──► rest
 ```
 
-1. `first.next = second.next` → `first` now holds `rest`.
-2. `second.next = first` → `second` now holds `first`.
-3. `prev.next = second` → `prev` now holds `second`.
+Here's each hand change as a picture:
 
-Then we move `prev` up to `first` (which is now the back of the swapped pair) and do the next pair.
+**① `first.next = second.next`**: `first` lets go of `second` and grabs `rest`.
+
+```
+prev ──► first     second ──► rest
+           │                  ▲
+           └──────────────────┘
+```
+
+**② `second.next = first`**: `second` turns around and grabs `first`.
+
+```
+prev ──► first ──► rest
+           ▲
+second ────┘
+```
+
+**③ `prev.next = second`**: `prev` lets go of `first` and grabs `second`.
+
+```
+prev ──► second ──► first ──► rest      ✅ pair swapped
+```
+
+Then we move `prev` up to `first` (it's now the **back** of the swapped pair) and repeat for the next pair.
+
+### What if the order is wrong? ❌
+
+Try doing ② before ①:
+
+```
+second.next = first      →   first ──► second ──► first ──► second …   (a loop!)
+                              and the link to "rest" is gone forever
+```
+
+`second.next` was the **only** arrow pointing to the rest of the list. Overwrite it first and the rest of the list is lost. That's why ① always comes first: it saves `rest` into `first.next`.
+
+| Hand change | Saves / breaks | Must happen… |
+|-------------|----------------|--------------|
+| ① `first.next = second.next` | saves `rest` | first |
+| ② `second.next = first` | breaks `second → rest` (already saved ✅) | after ① |
+| ③ `prev.next = second` | breaks `prev → first` | any time after we've stored `first` |
 
 ### Why the `dummy` node?
 
@@ -144,12 +181,29 @@ prev
 
 `first = 1`, `second = 2`
 
-| Step | Code | What changes | List now |
-|:----:|------|--------------|----------|
-| 1 | `first.next = second.next` | `1` now points to `3` | `D → 1 → 3 → 4` (and `2 → 3`) |
-| 2 | `second.next = first` | `2` now points to `1` | `2 → 1 → 3 → 4` |
-| 3 | `prev.next = second` | `D` now points to `2` | `D → 2 → 1 → 3 → 4` |
-| 4 | `prev = first` | `prev` moves to `1` | |
+**① `first.next = second.next`**: `1` now points to `3`
+
+```
+D ──► 1     2 ──► 3 ──► 4 ──► null
+      │           ▲
+      └───────────┘
+```
+
+**② `second.next = first`**: `2` now points to `1`
+
+```
+D ──► 1 ──► 3 ──► 4 ──► null
+      ▲
+2 ────┘
+```
+
+**③ `prev.next = second`**: `D` now points to `2`
+
+```
+D ──► 2 ──► 1 ──► 3 ──► 4 ──► null
+```
+
+**④ `prev = first`**: `prev` moves to `1`, ready for the next pair
 
 ```
 D ──► 2 ──► 1 ──► 3 ──► 4 ──► null
@@ -163,12 +217,14 @@ D ──► 2 ──► 1 ──► 3 ──► 4 ──► null
 
 `first = 3`, `second = 4`
 
+Same 3 hand changes, just one pair further along:
+
 | Step | Code | What changes | List now |
 |:----:|------|--------------|----------|
-| 1 | `first.next = second.next` | `3` now points to `null` | `3 → null` |
-| 2 | `second.next = first` | `4` now points to `3` | `4 → 3 → null` |
-| 3 | `prev.next = second` | `1` now points to `4` | `D → 2 → 1 → 4 → 3` |
-| 4 | `prev = first` | `prev` moves to `3` | |
+| ① | `first.next = second.next` | `3` now points to `null` | `D → 2 → 1 → 3 → null` (and `4 → null`) |
+| ② | `second.next = first` | `4` now points to `3` | `4 → 3 → null` |
+| ③ | `prev.next = second` | `1` now points to `4` | `D → 2 → 1 → 4 → 3 → null` |
+| ④ | `prev = first` | `prev` moves to `3` | |
 
 ```
 D ──► 2 ──► 1 ──► 4 ──► 3 ──► null
@@ -244,6 +300,31 @@ class Solution:
         return second                              # second is the new front
 ```
 
+**How the recursion runs on `[1,2,3,4]`:** think of it as "I'll swap my pair, you swap the rest" 🤝
+
+```
+swapPairs(1→2→3→4)
+│   second = 2, asks: "swap the rest from 3, please"
+│
+├── swapPairs(3→4)
+│   │   second = 4, asks: "swap the rest from null, please"
+│   │
+│   ├── swapPairs(null)  →  returns null      (nothing to swap)
+│   │
+│   │   3.next = null,  4.next = 3
+│   └── returns 4        (list: 4 → 3)
+│
+│   1.next = 4,  2.next = 1
+└── returns 2            (list: 2 → 1 → 4 → 3)  ✅
+```
+
+| | Loop (submitted) | Recursion |
+|---|------------------|-----------|
+| **Idea** | Walk along, swap each pair in place | Swap the first pair, recursion swaps the rest |
+| **Needs a dummy?** | Yes | No, it just returns the new front |
+| **Extra space** | `O(1)` | `O(n)` call stack |
+| **Easier to…** | run on huge lists | read and write quickly |
+
 **Python (same loop as the JavaScript):**
 
 ```python
@@ -314,6 +395,18 @@ Let `n` = number of nodes.
 |---|:-----:|-----|
 | **Time** | `O(n)` | We visit each pair once. |
 | **Space** | `O(1)` | Only a few pointers (`dummy`, `prev`, `first`, `second`). The recursive version uses `O(n)` for the call stack. |
+
+---
+
+## 🧩 Same Pattern, Other Problems
+
+The **dummy node + `prev` pointer** trick shows up again and again with linked lists:
+
+| Problem | How the same trick helps |
+|---------|--------------------------|
+| [19. Remove Nth Node From End of List](../19.%20Remove%20Nth%20Node%20From%20End%20of%20List/Remove%20Nth%20Node%20From%20End%20of%20List.md) | Dummy lets you remove the head with no special case. |
+| [23. Merge k Sorted Lists](../23.%20Merge%20k%20Sorted%20Lists/Merge%20k%20Sorted%20Lists.md) | Dummy gives a safe start for building the merged list. |
+| [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | The "big brother" of this problem: instead of pairs (k = 2), reverse groups of any size `k`. |
 
 ---
 
