@@ -27,7 +27,7 @@ Given `n` pairs of parentheses, write a function to **generate all combinations 
 - `1 <= n <= 8`
 
 ---
-
+ 
 ## 💡 What Is the Question Really Asking?
 
 You have `n` **opening** brackets `(` and `n` **closing** brackets `)`. Write down **every** possible way to line them up so the result is "well-formed".
