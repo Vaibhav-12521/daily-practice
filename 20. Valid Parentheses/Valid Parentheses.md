@@ -23,7 +23,7 @@ An input string is valid if:
 **Output:** `true`
   
 ### Example 2
-  
+
 **Input:** `s = "()[]{}"`
 
 **Output:** `true`
