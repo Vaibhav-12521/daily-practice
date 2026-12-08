@@ -43,7 +43,7 @@ Return *the maximum amount of water a container can store*.
 
 **Output:** `1`
 
-### Constraints
+### Constraints 
 
 - `n == height.length`
 - `2 <= n <= 10^5`
