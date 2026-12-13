@@ -33,7 +33,7 @@ An input string is valid if:
 **Input:** `s = "(]"`
 
 **Output:** `false`
-
+ 
 ### Example 4
 
 **Input:** `s = "([])"`
