@@ -179,7 +179,7 @@ First, `t = 5`, so the loop runs 5 times.
 - **int?** 150,000 is less than about 2 billion. ✅ Print `* int`
 - **long?** ✅ Print `* long`
 
-### Number 3: `1500000000`
+### Number 3: `1500000000` 
 
 - `nextLong()` reads it. ✅ Print `1500000000 can be fitted in:`
 - **byte?** ❌ &nbsp; **short?** ❌
