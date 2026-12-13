@@ -33,7 +33,7 @@ Given `n` pairs of parentheses, write a function to **generate all combinations 
 You have `n` **opening** brackets `(` and `n` **closing** brackets `)`. Write down **every** possible way to line them up so the result is "well-formed". 
  
 **Well-formed** means every `(` gets closed by a `)` that comes **after** it, like doors you open and then close:
-
+ 
 | String | Well-formed? | Why |
 |--------|:------------:|-----|
 | `(())` | ✅ | Open, open, close, close. Every door is closed. |
