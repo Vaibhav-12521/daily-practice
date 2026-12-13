@@ -29,7 +29,7 @@ An input string is valid if:
 **Output:** `true`
  
 ### Example 3
-
+ 
 **Input:** `s = "(]"`
 
 **Output:** `false`
