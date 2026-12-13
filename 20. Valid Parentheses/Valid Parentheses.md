@@ -25,7 +25,7 @@ An input string is valid if:
 ### Example 2
 
 **Input:** `s = "()[]{}"`
-
+ 
 **Output:** `true`
 
 ### Example 3
