@@ -58,7 +58,7 @@ Think of it like ordering a meal combo:
 > List every possible meal.
  
 That's 3 × 3 = **9** combos.
- 
+
 ### How do we list them all? Backtracking 🌳
 
 We build each word **one letter at a time**, like walking down a tree:
