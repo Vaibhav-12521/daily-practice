@@ -53,7 +53,7 @@ Remember old phones where you typed messages using number keys? Each key had 3 o
 If someone presses `2` then `3`, they could mean **any** letter from `2` (a, b, c) followed by **any** letter from `3` (d, e, f). We need to list **every** possible word. 
 
 Think of it like ordering a meal combo:
-
+ 
 > **Pick 1 starter from {a, b, c}, then pick 1 main from {d, e, f}.**
 > List every possible meal.
 
