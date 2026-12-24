@@ -48,7 +48,7 @@ Return *the maximum amount of water a container can store*.
 - `n == height.length`
 - `2 <= n <= 10^5`
 - `0 <= height[i] <= 10^4`
-
+ 
 ---
 
 ## 💡 What Is the Question Really Asking?
