@@ -25,7 +25,7 @@ Each solved problem lives in its own folder with a `.md` file named after the pr
   <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a>
 
-## 📊 Pro gress
+## 📊 Progress
 
 <table>   
 <tr>
