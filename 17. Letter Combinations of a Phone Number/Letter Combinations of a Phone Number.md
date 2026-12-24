@@ -56,7 +56,7 @@ Think of it like ordering a meal combo:
  
 > **Pick 1 starter from {a, b, c}, then pick 1 main from {d, e, f}.**
 > List every possible meal.
-
+ 
 That's 3 × 3 = **9** combos.
 
 ### How do we list them all? Backtracking 🌳
