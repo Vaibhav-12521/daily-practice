@@ -77,7 +77,7 @@ We build each word **one letter at a time**, like walking down a tree:
  
 ---
  
-## ✅ Solution (JavaScript)
+## ✅ Solution (JavaScript) 
 
 ```javascript
 /**
