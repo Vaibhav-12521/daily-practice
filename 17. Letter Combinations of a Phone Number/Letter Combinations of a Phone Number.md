@@ -104,7 +104,7 @@ var letterCombinations = function(digits) {
         if (index === digits.length) {
             result.push(path);
             return;
-        } 
+        }
 
         const letters = map[digits[index]];
         for (let char of letters) {
