@@ -37,7 +37,7 @@ Merging them into one sorted linked list:
 ### Example 2
  
 **Input:** `lists = []`
-
+ 
 **Output:** `[]`
 
 ### Example 3
