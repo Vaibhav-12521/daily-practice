@@ -47,7 +47,7 @@ Merging them into one sorted linked list:
 **Output:** `[]`
  
 ### Constraints
- 
+
 - `k == lists.length`
 - `0 <= k <= 10⁴`
 - `0 <= lists[i].length <= 500`
