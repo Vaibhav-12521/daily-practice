@@ -86,7 +86,7 @@ Imagine you're paying an amount using **the biggest notes first**, like giving c
 To pay 3749, you'd hand over as many 1000s as you can, then 500s, then 100s, and so on, until nothing is left. Roman numerals work exactly the same way.
 
 The only twist is the special "4 and 9" cases (`IV`, `IX`, `XL`, `XC`, `CD`, `CM`). The easy trick: **treat them as extra notes** of their own. Then our list of "notes" becomes:
- 
+  
 | Value | 1000 | 900 | 500 | 400 | 100 | 90 | 50 | 40 | 10 | 9 | 5 | 4 | 1 |
 |-------|:----:|:---:|:---:|:---:|:---:|:--:|:--:|:--:|:--:|:-:|:-:|:-:|:-:|
 | Symbol | M | CM | D | CD | C | XC | L | XL | X | IX | V | IV | I |
