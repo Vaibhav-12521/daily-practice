@@ -187,7 +187,7 @@ First, `t = 5`, so the loop runs 5 times.
 - **long?** ✅ Print `* long`
 
 ### Number 4: `213333333333333333333333333333333333` 
-  
+   
 - `nextLong()` tries to read it, but this number has **36 digits**. The biggest `long` has only 19 digits.
 - Java throws an error 💥, so we skip all the `if` checks and jump to `catch`.
 - `sc.next()` reads the number as text: `"213333333333333333333333333333333333"`
