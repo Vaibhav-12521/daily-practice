@@ -50,7 +50,7 @@ Return *the maximum amount of water a container can store*.
 - `0 <= height[i] <= 10^4`
  
 ---
-
+ 
 ## 💡 What Is the Question Really Asking?
 
 Pick **any two lines** and imagine pouring water between them. How much water stays in?
