@@ -60,7 +60,7 @@ Think of it like ordering a meal combo:
 That's 3 × 3 = **9** combos.
  
 ### How do we list them all? Backtracking 🌳
- 
+
 We build each word **one letter at a time**, like walking down a tree:
 
 ```
