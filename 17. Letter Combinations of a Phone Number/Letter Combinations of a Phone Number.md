@@ -83,7 +83,7 @@ We build each word **one letter at a time**, like walking down a tree:
 /**
  * @param {string} digits
  * @return {string[]}
- */ 
+ */
 var letterCombinations = function(digits) {
     if (digits.length === 0) return [];
 
