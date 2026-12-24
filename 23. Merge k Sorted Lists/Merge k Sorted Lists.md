@@ -43,7 +43,7 @@ Merging them into one sorted linked list:
 ### Example 3
  
 **Input:** `lists = [[]]`
- 
+
 **Output:** `[]`
 
 ### Constraints
