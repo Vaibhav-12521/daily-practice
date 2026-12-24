@@ -112,7 +112,7 @@ Let's run the query on the example table by hand.
 
 ### Step 1: Find "yesterday" for every day (the `JOIN`)
 
-For each row in **w1** (today), we look for a row in **w2** whose date is exactly one day earlier.
+For each row in **w1** (today), we look for a row in **w2** whose date is exactly one day earlier. 
 
 **Day 1: `2015-01-01` (id 1)** 
 - Yesterday would be `2014-12-31`. 
