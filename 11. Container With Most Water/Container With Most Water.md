@@ -42,7 +42,7 @@ Return *the maximum amount of water a container can store*.
 **Input:** `height = [1,1]`
 
 **Output:** `1`
-
+ 
 ### Constraints 
 
 - `n == height.length`
