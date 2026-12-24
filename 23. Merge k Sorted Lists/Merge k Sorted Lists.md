@@ -19,7 +19,7 @@ You are given an array of `k` linked-lists `lists`, each linked-list is sorted i
 **Output:** `[1,1,2,3,4,4,5,6]`
  
 **Explanation:** The linked-lists are:
-
+ 
 ```
 [
   1->4->5,
