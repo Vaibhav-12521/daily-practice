@@ -76,7 +76,7 @@ We build each word **one letter at a time**, like walking down a tree:
 - Then we go back up and try the next letter. Going back up is why it's called **backtracking**.
  
 ---
-
+ 
 ## ✅ Solution (JavaScript)
 
 ```javascript
