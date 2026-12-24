@@ -45,7 +45,7 @@ Merging them into one sorted linked list:
 **Input:** `lists = [[]]`
  
 **Output:** `[]`
-
+ 
 ### Constraints
 
 - `k == lists.length`
