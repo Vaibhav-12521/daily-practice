@@ -54,7 +54,7 @@ Return *the maximum amount of water a container can store*.
 ## 💡 What Is the Question Really Asking?
 
 Pick **any two lines** and imagine pouring water between them. How much water stays in?
- 
+
 Two things decide it:
 
 - **Width** = the distance between the two lines (`right - left`).
