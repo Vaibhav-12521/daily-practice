@@ -35,7 +35,7 @@ Each solved problem lives in its own folder with a `.md` file named after the pr
 </tr>  
 <tr> 
 <td valign="top">   
-
+ 
 | Level | Solved | Share |
 |-------|:------:|-------| 
 | 🟢 Easy | **4** | `████░░░░░░` 36% |
