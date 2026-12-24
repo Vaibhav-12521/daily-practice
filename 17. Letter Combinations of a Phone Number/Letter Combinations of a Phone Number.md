@@ -111,11 +111,11 @@ var letterCombinations = function(digits) {
             backtrack(index + 1, path + char);
         }
     };
- 
+
     backtrack(0, '');
     return result;
 };
-``` 
+```
 
 ### What Each Part Does
 
